@@ -1,0 +1,1 @@
+Open the assignment chart in an authenticated browser. Copy its displayed assignment ID. Select Week 1 and click each date button. Read the exact digits in the USD tooltip. Repeat for Week 2. Map D01 through D12 to those whole-dollar values. Use the displayed ID as assignment.
