@@ -1,2 +1,3 @@
-# tds-ga6-agent-submissions
-IIT Madras TDS GA6 submissions [agent:306579488977e9d6ad4435a7ea048246]
+# Daily revenue
+
+The report maps the 12 plotted date codes to whole-dollar revenue.
